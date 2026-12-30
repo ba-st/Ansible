@@ -11,9 +11,9 @@ Ansible is a AMQP client library for Smalltalk supporting 0-8 and 0-9-1
 [![Baseline Groups](https://github.com/ba-st/Ansible/actions/workflows/loading-groups.yml/badge.svg)](https://github.com/ba-st/Ansible/actions/workflows/loading-groups.yml)
 [![Markdown Lint](https://github.com/ba-st/Ansible/actions/workflows/markdown-lint.yml/badge.svg)](https://github.com/ba-st/Ansible/actions/workflows/markdown-lint.yml)
 
-[![Pharo 11](https://img.shields.io/badge/Pharo-11-informational)](https://pharo.org)
 [![Pharo 12](https://img.shields.io/badge/Pharo-12-informational)](https://pharo.org)
 [![Pharo 13](https://img.shields.io/badge/Pharo-13-informational)](https://pharo.org)
+[![Pharo 14](https://img.shields.io/badge/Pharo-14-informational)](https://pharo.org)
 
 An [Ansible](https://en.wikipedia.org/wiki/Ansible) is a fictional device
 capable of near-instantaneous communication. It can send and receive message
