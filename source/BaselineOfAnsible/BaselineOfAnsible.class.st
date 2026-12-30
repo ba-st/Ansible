@@ -50,37 +50,24 @@ BaselineOfAnsible >> setUpDependencies: spec [
     project: 'XMLParser-Core' copyFrom: 'XMLParser' with: [ spec loads: 'Core' ].
 
   spec
-    baseline: 'Bell' with: [ spec repository: 'github://ba-st/Bell:v4' ];
+    baseline: 'Bell' with: [ spec repository: 'github://ba-st/Bell:v5' ];
     project: 'Bell-SUnit' copyFrom: 'Bell' with: [ spec loads: 'Dependent-SUnit-Extensions' ].
 
   spec
-    baseline: 'Launchpad' with: [ spec repository: 'github://ba-st/Launchpad:v8' ];
+    baseline: 'Launchpad' with: [ spec repository: 'github://ba-st/Launchpad:v9' ];
     project: 'Launchpad-Deployment' copyFrom: 'Launchpad' with: [ spec loads: 'Deployment' ].
 
   spec
-    baseline: 'Buoy' with: [ spec repository: 'github://ba-st/Buoy:v8' ];
+    baseline: 'Buoy' with: [ spec repository: 'github://ba-st/Buoy:v9' ];
     project: 'Buoy-SUnit' copyFrom: 'Buoy' with: [ spec loads: 'Dependent-SUnit-Extensions' ].
 
   spec
-    baseline: 'Hyperspace' with: [ spec repository: 'github://ba-st/Hyperspace:v8' ];
+    baseline: 'Hyperspace' with: [ spec repository: 'github://ba-st/Hyperspace:v9' ];
     project: 'Hyperspace-Deployment' copyFrom: 'Hyperspace' with: [ spec loads: 'Deployment' ]
 ]
 
 { #category : 'baselines' }
 BaselineOfAnsible >> setUpDeploymentPackages: spec [
-
-  spec for: #( 'pharo10.x' 'pharo11.x' ) do: [
-      spec
-        package: 'Ansible-Pharo-Pending-Patches';
-        group: 'RabbitMQ' with: 'Ansible-Pharo-Pending-Patches'.
-      spec
-        package: 'Ansible-RabbitMQ' with: [
-            spec requires:
-                #( 'Ansible-Pharo-Pending-Patches' 'Ansible-Protocol-091' 'Launchpad-Deployment'
-                   'Hyperspace-Deployment' )
-          ];
-        group: 'RabbitMQ' with: 'Ansible-RabbitMQ'
-    ].
 
   spec
     package: 'Ansible-Protocol-Core';
